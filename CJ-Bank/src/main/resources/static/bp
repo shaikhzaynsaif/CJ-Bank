@@ -1,0 +1,119 @@
+## 🧠 1. Project Overview
+
+**Project Title:** Bank Management System (Backend-Focused)
+**Tech Stack (suggested):**
+
+* **Language:** Java (Spring Boot)
+* **Database:** MySQL / PostgreSQL
+* **Security:** Spring Security + JWT
+* **Build Tool:** Maven or Gradle
+* **API Testing:** Postman
+* **Optional Add-ons:** Swagger UI, Docker, Redis (for caching)
+(not to be included in the 7 days planning)
+**Goal:** Build a backend API that simulates a digital bank — handling accounts, transactions, and users securely.
+
+---
+
+## ⚙️ 2. Core Functionalities (MVP – Minimum Viable Product)
+
+Here’s what a solid version 1 could include:
+
+### 👤 User Management
+
+* Register new users (with roles like *Admin* / *Customer*)
+* Login and JWT authentication
+* Update profile, change password
+* View user details (admin-only)
+
+### 🏦 Account Management
+
+* Create a new bank account (e.g., Savings / Current)
+* View account balance
+* Deposit money
+* Withdraw money
+* Close account
+
+### 💸 Transaction Management
+
+* Transfer funds between accounts
+* View transaction history
+* Each transaction should be recorded with:
+
+  * Transaction ID
+  * Timestamp
+  * Amount
+  * Type (Credit/Debit/Transfer)
+  * Status (Success/Failed)
+
+### 📊 Admin Features
+
+* View all customers and accounts
+* Freeze/unfreeze an account
+* Approve or reject transactions (optional)
+* Generate simple reports (total deposits, withdrawals, etc.)
+
+---
+
+## 🎯 3. Bonus / Advanced Features (for “Wow” factor)(not to be included in the 7 days planning)
+
+If you want to impress interviewers:
+
+* **Email Notifications:** send confirmation emails on transactions
+* **2-Factor Authentication** for login
+* **Mini statement PDF generation**
+* **Daily interest calculation on savings accounts**
+* **Microservice version**: separate user-service, account-service, transaction-service
+
+---
+
+## 🧱 4. Project Architecture (Clean + Interview Friendly)
+
+```
+Backend (Spring Boot)
+│
+├── Controller (REST endpoints)
+├── Service (business logic)
+├── Repository (data access)
+├── Model/Entity (JPA entities)
+└── Security (JWT + Auth filters)
+```
+
+Example API Routes:
+
+```
+POST /api/auth/register
+POST /api/auth/login
+GET  /api/accounts/{id}
+POST /api/accounts/{id}/deposit
+POST /api/accounts/{id}/withdraw
+POST /api/transfer
+GET  /api/transactions/user/{id}
+```
+
+---
+
+## 🧩 5. How it should *look* (if you build a UI later)
+
+You can either:
+
+* Keep it backend-only (Postman-tested APIs)
+* Or add a simple frontend with React / Angular showing:(not to be included in the 7 days planning)
+
+  * Dashboard → balance + recent transactions
+  * Buttons → Deposit, Withdraw, Transfer
+  * Admin Panel → Manage users
+
+---
+
+## 🚀 6. What You’ll Learn / Show Recruiters
+
+| Skill                         | What it shows                        |
+| ----------------------------- | ------------------------------------ |
+| Java + Spring Boot            | You can build production-style APIs  |
+| REST design                   | You understand backend structure     |
+| MySQL + JPA                   | You know database mapping            |
+| JWT Security                  | You know how to handle auth securely |
+| Clean Architecture            | You write modular, maintainable code |
+| Git + Postman + Documentation | You work like a real developer       |
+
+---

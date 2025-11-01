@@ -1,0 +1,13 @@
+## 🧭 Plan
+
+| Day      | Goal                                                     | Notes                        |
+| -------- | -------------------------------------------------------- | ---------------------------- |
+| ✅ Day 1  | Setup project, MySQL, structure                          | Done                         |
+| ✅ Day 2  | Entities + Repositories                                  | Done                         |
+| 🚀 Day 3 | **Account CRUD + basic transactions**                    | We'll do this next           |
+| 🔜 Day 4 | **Transaction history + transfer between accounts**      | Core banking logic           |
+| Day 5    | Admin features (view all users/accounts, freeze account) | Optional advanced            |
+| Day 6    | Add **Spring Security + JWT**                            | Secure everything at the end |
+| Day 7    | Documentation + Postman collection + polish              | Ready for GitHub             |
+
+---
